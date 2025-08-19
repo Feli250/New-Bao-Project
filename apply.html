@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Apply for programming courses at Bao Academy. Fill out our application form to start your journey in technology.">
+    <title>Apply - Bao Academy</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="logo.png" alt="Bao Academy Logo" class="nav-logo-img">
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link">About Us</a>
+                </li>
+                <li class="nav-item">
+                    <a href="courses.html" class="nav-link">Courses</a>
+                </li>
+                <li class="nav-item">
+                    <a href="apply.html" class="nav-link active">Apply</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container centered">
+            <div class="hero-content">
+                <h1 class="hero-title">Apply for a Course</h1>
+                <p class="hero-subtitle">Start your journey towards a successful career in technology with Bao Academy.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Application Form -->
+    <section class="apply-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Course Application Form</h2>
+                <p>Fill out the form below to apply for your preferred course</p>
+            </div>
+            
+            <div class="form-container">
+                <form id="applyForm" class="application-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="fullName">Full Name *</label>
+                            <input type="text" id="fullName" name="fullName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="age">Age</label>
+                            <input type="number" id="age" name="age" min="8" max="100">
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="course">Select Course *</label>
+                        <select id="course" name="course" required>
+                            <option value="">Choose a course...</option>
+                            <option value="web-development">Web Development</option>
+                            <option value="mobile-development">Mobile Application Development</option>
+                            <option value="data-analysis">Data Analysis</option>
+                            <option value="machine-learning">Machine Learning</option>
+                            <option value="basic-computing">Basic Computing</option>
+                            <option value="programming-kids">Programming for Kids</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="learningMode">Preferred Learning Mode *</label>
+                        <select id="learningMode" name="learningMode" required>
+                            <option value="">Choose learning mode...</option>
+                            <option value="online">Online Learning</option>
+                            <option value="on-site">On-Site Learning</option>
+                            <option value="hybrid">Hybrid (Online + On-Site)</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="experience">Programming Experience</label>
+                        <select id="experience" name="experience">
+                            <option value="">Select your experience level...</option>
+                            <option value="none">No experience (Beginner)</option>
+                            <option value="basic">Basic knowledge</option>
+                            <option value="intermediate">Intermediate</option>
+                            <option value="advanced">Advanced</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="goals">What are your learning goals?</label>
+                        <textarea id="goals" name="goals" rows="4" placeholder="Tell us about your career goals and what you hope to achieve from this course..."></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Additional Information</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Any additional information you'd like to share..."></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="newsletter" value="yes">
+                            <span class="checkmark"></span>
+                            I would like to receive updates about new courses and events
+                        </label>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="terms" value="yes" required>
+                            <span class="checkmark"></span>
+                            I agree to the terms and conditions *
+                        </label>
+                    </div>
+                    
+                    <div class="form-submit">
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-paper-plane"></i>
+                            Submit Application
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Application Process -->
+    <section class="process-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Application Process</h2>
+                <p>Here's what happens after you submit your application</p>
+            </div>
+            <div class="process-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Submit Application</h3>
+                    <p>Fill out and submit your application form with all required information.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Review Process</h3>
+                    <p>Our team will review your application within 24-48 hours.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Contact You</h3>
+                    <p>We'll contact you via email or phone to discuss your application.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h3>Enrollment</h3>
+                    <p>Complete enrollment and start your learning journey with us!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Apply -->
+    <section class="why-apply-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Apply to Bao Academy?</h2>
+                <p>Join hundreds of successful graduates</p>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Expert Instructors</h3>
+                    <p>Learn from industry professionals with years of experience in software development.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>Hands-on Learning</h3>
+                    <p>Work on real-world projects that build your portfolio and practical skills.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3>Certification</h3>
+                    <p>Earn a recognized certificate that can help you stand out in the job market.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3>Career Support</h3>
+                    <p>Get help with job placement, resume building, and interview preparation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Frequently Asked Questions</h2>
+                <p>Common questions about our application process</p>
+            </div>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h3>What are the requirements to apply?</h3>
+                    <p>Most of our courses are open to beginners. For advanced courses like Machine Learning, some programming experience is recommended. We'll assess your background during the application review.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>How long does the application process take?</h3>
+                    <p>We typically review applications within 24-48 hours and will contact you via email or phone to discuss next steps.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>What documents do I need to provide?</h3>
+                    <p>For now, just complete the application form. We may request additional documents like ID or educational certificates during the enrollment process.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Can I apply for multiple courses?</h3>
+                    <p>Yes, you can apply for multiple courses. However, we recommend focusing on one course at a time to ensure the best learning experience.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>What if I have no programming experience?</h3>
+                    <p>No problem! We have courses designed for complete beginners, including Basic Computing and Programming for Kids. Our instructors will guide you from the basics.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Is financial assistance available?</h3>
+                    <p>We offer flexible payment plans and occasionally have scholarships available. Contact us directly to discuss your specific situation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Transform Your Career?</h2>
+                <p>Don't wait - start your journey in technology today!</p>
+                <div class="cta-buttons">
+                    <a href="#applyForm" class="btn btn-primary">Apply Now</a>
+                    <a href="contact.html" class="btn btn-secondary">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Bao Academy</h3>
+                    <p>Empowering future developers with comprehensive programming education and hands-on learning experiences.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="courses.html">Courses</a></li>
+                        <li><a href="apply.html">Apply</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-phone"></i> +237 654547772</p>
+                        <p><i class="fas fa-envelope"></i> contact@baoacademy.com</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Behind Santa Lucia Bonamoussadi</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Bao Academy. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    
+    <!--Start of Tawk.to Script-->
+    <script type="text/javascript">
+    var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+    (function(){
+    var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+    s1.async=true;
+    s1.src='https://embed.tawk.to/6899b519e0fd9f192a11138e/1j2c6mrk2';
+    s1.charset='UTF-8';
+    s1.setAttribute('crossorigin','*');
+    s0.parentNode.insertBefore(s1,s0);
+    })();
+    </script>
+    <!--End of Tawk.to Script-->
+</body>
+</html>
